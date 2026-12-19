@@ -132,3 +132,16 @@
     }
   }
   
+
+/* Responsividade (mobile): imagens fluidas e sem rolagem horizontal,
+   preservando o visual no desktop. */
+img, iframe, video { max-width: 100%; height: auto; }
+@media (max-width: 768px) {
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    .footer .row > div { margin-bottom: 12px; }
+}
+@media (max-width: 480px) {
+    h1 { font-size: 1.5rem; }
+    body { padding-left: 8px; padding-right: 8px; }
+}
